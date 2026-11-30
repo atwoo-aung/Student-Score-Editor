@@ -1,0 +1,49 @@
+body {
+    background-color: white;
+    font-family: Arial, san-serif;
+}
+
+.contianer {
+    max-width: 1000px;
+}
+
+h1 {
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    text-align: center;
+    vertical-align: middle;
+    background-color: #f2f2f2 !important;
+    font-weight: bold;
+}
+
+td {
+    vertical-align: middle;
+}
+
+td:nth-child(2) {
+    text-align: left;
+}
+
+.editable-score {
+    cursor: pointer;
+}
+
+.editable-score:hover {
+    background-color: #f0f0f0;
+}
+
+.score-input {
+    width: 100%;
+    min-width: 70px;
+    padding: 4px;
+    text-align: center;
+}
